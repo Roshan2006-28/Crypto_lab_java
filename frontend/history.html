@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CRYPTO LAB - Encryption History</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="history" class="text-light">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-black border-bottom border-info">
+    <div class="container"><a class="navbar-brand text-info fw-bold">CRYPTO LAB</a><div class="navbar-nav ms-auto"><a class="nav-link" data-nav="dashboard">Dashboard</a><a class="nav-link" data-nav="encrypt">Encrypt</a><a class="nav-link" data-nav="decrypt">Decrypt</a><a class="nav-link" data-nav="algorithms">Algorithms</a><a class="nav-link text-danger" data-nav="logout">Logout</a></div></div>
+  </nav>
+  <main class="container py-4">
+    <h2 class="text-info mb-3">Encryption History</h2>
+    <div class="table-responsive neo-panel p-2">
+      <table class="table table-dark table-striped align-middle mb-0">
+        <thead>
+          <tr>
+            <th>Input Text</th>
+            <th>Algorithm Used</th>
+            <th>Key</th>
+            <th>Encrypted Result</th>
+            <th>Decrypted Result</th>
+            <th>Timestamp</th>
+          </tr>
+        </thead>
+        <tbody id="historyBody"></tbody>
+      </table>
+    </div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

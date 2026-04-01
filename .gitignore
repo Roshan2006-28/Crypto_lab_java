@@ -1,0 +1,29 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Environment / secrets
+.env
+.env.*
+
+# Java / Maven
+target/
+*.class
+
+# Node (if ever added)
+node_modules/
+dist/
+build/
+
+# Local embedded DB artifacts (do not commit)
+backend/data/
+*.mv.db
+*.lock.db
+
